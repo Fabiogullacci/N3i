@@ -21,6 +21,8 @@ if exist downloads rmdir /S /Q downloads
 
 if exist index.html del /Q index.html
 if exist robots.txt del /Q robots.txt
+if exist llms.txt del /Q llms.txt
+if exist llms-full.txt del /Q llms-full.txt
 if exist sitemap-index.xml del /Q sitemap-index.xml
 if exist sitemap-0.xml del /Q sitemap-0.xml
 if exist sitemap.xml del /Q sitemap.xml

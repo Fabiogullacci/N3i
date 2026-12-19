@@ -19,11 +19,43 @@ import CalculadoraTablerosEn from '../../components/CalculadoraTablerosEn.astro'
 import CalculadoraPlanillaTotalizadoraEn from '../../components/CalculadoraPlanillaTotalizadoraEn.astro';
 import CalculadoraUValueEn from '../../components/CalculadoraUValueEn.astro';
 import CalculadoraMantenimientoEn from '../../components/CalculadoraMantenimientoEn.astro';
+
+const enToolsSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://n3i.com.ar/en/tools/#webapp",
+      "name": "N3i Engineering Calculators Suite",
+      "url": "https://n3i.com.ar/en/tools/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "All",
+      "inLanguage": "en",
+      "description": "Free suite of online engineering calculators: electricity bill & reactive power audit, AC cooling load (BTU/frigories), cable voltage drop, DIN rail electrical panels, drywall materials, gas, solar PV, lighting, hydraulics, and CCTV.",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://n3i.com.ar/#organization",
+        "name": "N3i Engineering & Maintenance",
+        "url": "https://n3i.com.ar"
+      },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://n3i.com.ar/en/tools/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://n3i.com.ar/en/" },
+        { "@type": "ListItem", "position": 2, "name": "Engineering Tools", "item": "https://n3i.com.ar/en/tools/" }
+      ]
+    }
+  ]
+});
 ---
 <Layout 
-  title="Electrical Consumption Calculator | N3i Tools" 
-  description="Calculate the approximate electrical consumption of your appliances in Watts and Amperes (220V)."
+  title="Online Engineering Calculators & Tools | N3i" 
+  description="Free suite of online technical calculators by N3i: electrical power & bill audit, cable sizing, DIN panels, HVAC frigories, drywall, gas, hydraulics, CCTV, and solar PV."
   lang="en"
+  schemaJson={enToolsSchema}
 >
   <Header lang="en" />
   

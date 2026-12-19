@@ -2,8 +2,48 @@
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
+
+const enSchemaData = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://n3i.com.ar/#organization",
+      "name": "N3i Engineering & Maintenance",
+      "alternateName": ["N3i", "Nivel 3 Instalaciones"],
+      "description": "Comprehensive industrial maintenance and engineering company in Bahía Blanca, Argentina. Electrical panels, industrial gas, plumbing, data networks, CCTV, fire alarms, home automation, solar PV, and Steel Frame turnkey works.",
+      "url": "https://n3i.com.ar/en/",
+      "logo": "https://n3i.com.ar/assets/img/logo.webp",
+      "telephone": "+5492914168232",
+      "email": "n3ibhi@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Bahía Blanca",
+        "addressRegion": "Buenos Aires",
+        "addressCountry": "AR"
+      },
+      "sameAs": [
+        "https://www.instagram.com/nivel3inst/",
+        "https://www.facebook.com/nivel3serv",
+        "https://wa.me/5492914168232"
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Fabio Gullacci",
+        "jobTitle": "Lead Technical Engineer"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://n3i.com.ar/en/#webpage",
+      "url": "https://n3i.com.ar/en/",
+      "name": "N3i Engineering & Maintenance | Industrial Maintenance and Works in Bahía Blanca",
+      "inLanguage": "en"
+    }
+  ]
+});
 ---
-<Layout title="N3i Engineering & Maintenance | Industrial Maintenance and Works in Bahía Blanca" description="Comprehensive support in preventive maintenance, electricity, gas, plumbing, data networks, security, domotics, and Steel Frame in Bahía Blanca." lang="en">
+<Layout title="N3i Engineering & Maintenance | Industrial Maintenance and Works in Bahía Blanca" description="Comprehensive support in preventive maintenance, electricity, gas, plumbing, data networks, security, domotics, and Steel Frame in Bahía Blanca." lang="en" schemaJson={enSchemaData} canonicalUrl="https://n3i.com.ar/en/">
   <Header lang="en" />
   <!-- Hero Section -->
   <section class="hero" id="inicio">

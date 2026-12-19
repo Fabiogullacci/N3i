@@ -1,27 +1,133 @@
 # Robots.txt for N3i Engineering & Maintenance (https://n3i.com.ar)
+# Optimizado para buscadores tradicionales (Google, Bing, Apple) y buscadores/asistentes de IA
+# (Gemini, ChatGPT/OpenAI, Claude/Anthropic, Meta AI/Muse, Perplexity, Grok, Mistral, DuckAssist)
+
 User-agent: *
 Allow: /
 Disallow: /gracias/
 Disallow: /portal/
 
-# Reglas optimizadas para Googlebot (Máxima indexación de servicios y calculadoras)
+# --- Buscadores principales ---
 User-agent: Googlebot
 Allow: /
 Disallow: /gracias/
 Disallow: /portal/
 
-# Permitir indexación de fotos de obras y diagramas técnicos en Google Imágenes
 User-agent: Googlebot-Image
 Allow: /assets/
 Allow: /
 
-# Bingbot
 User-agent: Bingbot
 Allow: /
 Disallow: /gracias/
 Disallow: /portal/
 
+User-agent: Applebot
+Allow: /
+Disallow: /gracias/
+Disallow: /portal/
+
+# --- Asistentes y motores de búsqueda con IA ---
+# Google Gemini / AI Overviews
+User-agent: Google-Extended
+Allow: /
+Disallow: /gracias/
+Disallow: /portal/
+
+# OpenAI / ChatGPT Search
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /gracias/
+Disallow: /portal/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /gracias/
+Disallow: /portal/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /gracias/
+Disallow: /portal/
+
+# Anthropic / Claude
+User-agent: ClaudeBot
+Allow: /
+Disallow: /gracias/
+Disallow: /portal/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /gracias/
+Disallow: /portal/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /gracias/
+Disallow: /portal/
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /gracias/
+Disallow: /portal/
+
+# Meta AI / Muse (Meta / Zuckerberg)
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /gracias/
+Disallow: /portal/
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+Disallow: /gracias/
+Disallow: /portal/
+
+User-agent: FacebookBot
+Allow: /
+Disallow: /gracias/
+Disallow: /portal/
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+Disallow: /gracias/
+Disallow: /portal/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /gracias/
+Disallow: /portal/
+
+# Apple Intelligence, xAI Grok, DuckDuckGo AI, Mistral, You.com
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /gracias/
+Disallow: /portal/
+
+User-agent: GrokBot
+Allow: /
+Disallow: /gracias/
+Disallow: /portal/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /gracias/
+Disallow: /portal/
+
+User-agent: MistralAI-User
+Allow: /
+Disallow: /gracias/
+Disallow: /portal/
+
+User-agent: YouBot
+Allow: /
+Disallow: /gracias/
+Disallow: /portal/
+
+# Contexto estructurado para LLMs / IA
+# https://n3i.com.ar/llms.txt
+# https://n3i.com.ar/llms-full.txt
+
 # Sitemaps oficiales declarados
 Sitemap: https://n3i.com.ar/sitemap-index.xml
 Sitemap: https://n3i.com.ar/sitemap-0.xml
-

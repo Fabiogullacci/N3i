@@ -85,6 +85,10 @@ import FiestasOverlay from '../components/FiestasOverlay.astro';
 		{hreflangEn && <link rel="alternate" hreflang="en" href={hreflangEn} />}
 		{hreflangDefault && <link rel="alternate" hreflang="x-default" href={hreflangDefault} />}
 
+		<!-- AI / LLM discovery links (llms.txt standard) -->
+		<link rel="alternate" type="text/plain" title="N3i LLMs Summary" href="https://n3i.com.ar/llms.txt" />
+		<link rel="alternate" type="text/plain" title="N3i LLMs Full Technical Context" href="https://n3i.com.ar/llms-full.txt" />
+
 		<!-- OpenGraph / Facebook -->
 		<meta property="og:type" content="website" />
 		<meta property="og:url" content={canonical} />

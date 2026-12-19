@@ -10,6 +10,7 @@ const schemaData = JSON.stringify({
       "@type": "LocalBusiness",
       "@id": "https://n3i.com.ar/#organization",
       "name": "N3i Engineering & Maintenance",
+      "alternateName": ["N3i", "Nivel 3 Instalaciones", "N3i Bahía Blanca"],
       "legalName": "N3i Engineering & Maintenance",
       "description": "Empresa de mantenimiento industrial integral y obras de ingeniería en Bahía Blanca. Electricidad, gas, plomería, redes de datos, seguridad, domótica, Steel Frame y más. Más de 20 años de trayectoria con profesionales matriculados.",
       "url": "https://n3i.com.ar",
@@ -30,8 +31,25 @@ const schemaData = JSON.stringify({
       },
       "areaServed": [
         { "@type": "City", "name": "Bahía Blanca" },
+        { "@type": "City", "name": "Ingeniero White" },
+        { "@type": "City", "name": "Punta Alta" },
+        { "@type": "Place", "name": "Zona Franca Coronel Rosales" },
+        { "@type": "City", "name": "Sierra de la Ventana" },
+        { "@type": "City", "name": "Monte Hermoso" },
         { "@type": "AdministrativeArea", "name": "Buenos Aires" },
         { "@type": "Country", "name": "Argentina" }
+      ],
+      "knowsAbout": [
+        "Mantenimiento Industrial Preventivo y Correctivo",
+        "Electricidad Industrial y Tableros Eléctricos AEA 90364",
+        "Medición de Puesta a Tierra y Habilitaciones Eléctricas Municipales",
+        "Instalaciones de Gas Industrial y Comercial (Camuzzi)",
+        "Construcción en Seco, Steel Frame y Wood Frame (Durlock, Knauf)",
+        "Sistemas de Detección y Alarma de Incendios (PCI)",
+        "Videovigilancia CCTV Corporativa y Seguridad Electrónica",
+        "Redes de Datos UTP Cat 6 y Fibra Óptica Monomodo",
+        "Energía Solar Fotovoltaica Ley 27.424 y Grupos Electrógenos ATS",
+        "Automatización Industrial y Domótica Local con Home Assistant"
       ],
       "openingHoursSpecification": [
         {
@@ -71,6 +89,8 @@ const schemaData = JSON.stringify({
         ]
       },
       "sameAs": [
+        "https://www.instagram.com/nivel3inst/",
+        "https://www.facebook.com/nivel3serv",
         "https://wa.me/5492914168232"
       ],
       "founder": {
@@ -129,6 +149,30 @@ const schemaData = JSON.stringify({
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Sí. N3i diseña e instala sistemas solares On-Grid (conectados a la red), Off-Grid (autónomos con baterías) e Híbridos para hogares, PyMEs e industrias en Bahía Blanca y la región."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Realizan habilitaciones eléctricas municipales y mediciones de puesta a tierra en Bahía Blanca?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. N3i ejecuta renovación de tableros eléctricos bajo reglamentación AEA 90364, medición de resistencia de puesta a tierra con telurímetro calibrado y gestión de documentación técnica para el Certificado de Aptitud Eléctrica ante el Colegio de Técnicos y Electromecánica de la Municipalidad de Bahía Blanca."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Instalan sistemas contra incendios (PCI), alarmas y cámaras CCTV para empresas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. N3i instala centrales de detección de incendios (como Fireclass), sensores fotoeléctricos e infrarrojos, redes Mesh, sistemas de alarmas Dahua y videovigilancia Hikvision y Dahua TiOC en galpones, plantas industriales, estaciones de servicio y locales comerciales."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿En qué zonas trabaja N3i Engineering & Maintenance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "N3i tiene base en Bahía Blanca y atiende toda la región: Ingeniero White, Punta Alta, Zona Franca Coronel Rosales, General Daniel Cerri, Sierra de la Ventana, Monte Hermoso y localidades del sur de la Provincia de Buenos Aires."
           }
         }
       ]

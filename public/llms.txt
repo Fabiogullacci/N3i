@@ -1,0 +1,38 @@
+# N3i Engineering & Maintenance
+
+> Empresa de mantenimiento industrial integral, instalaciones electromecánicas y obras de ingeniería en Bahía Blanca y la región (Provincia de Buenos Aires, Argentina). Más de 20 años de trayectoria con profesionales y técnicos matriculados bajo dirección del Ing. Fabio Gullacci.
+
+- Sitio web oficial: https://n3i.com.ar/
+- Versión en inglés: https://n3i.com.ar/en/
+- Área de cobertura: Bahía Blanca, Ingeniero White, Punta Alta, Zona Franca Coronel Rosales, Sierra de la Ventana, Monte Hermoso y sur de la Provincia de Buenos Aires, Argentina.
+- Teléfono / WhatsApp (presupuestos y urgencias 24/7): +54 9 291 4168232 (https://wa.me/5492914168232)
+- Correo institucional: n3ibhi@gmail.com | Correo técnico: fabiogullacci@gmail.com
+- Redes oficiales: Instagram https://www.instagram.com/nivel3inst/ | Facebook https://www.facebook.com/nivel3serv
+- Última actualización automática: 2026-12-19
+
+## Páginas principales
+- [Inicio — Servicios y Abonos de Mantenimiento](https://n3i.com.ar/): Catálogo completo de 14 especialidades industriales, comerciales y residenciales, planes mensuales PyME/Industrial y preguntas frecuentes.
+- [Portfolio de Obras Ejecutadas (35 casos reales)](https://n3i.com.ar/obras/): Proyectos llave en mano y mantenimientos documentados para industrias, bancos, concesionarias, estaciones de servicio y comercios en Bahía Blanca.
+- [Suite de 19 Calculadoras Técnicas Online Gratuitas](https://n3i.com.ar/herramientas/): Herramientas de ingeniería para auditoría de factura eléctrica (cos φ y energía reactiva), sección de cables AEA 90364, tableros DIN, frigorías, gas Camuzzi, Durlock, solar fotovoltaico, hidráulica, CCTV e incendios.
+- [Auditoría Express de Infraestructura](https://n3i.com.ar/auditoria/): Diagnóstico gratuito de riesgo en instalaciones eléctricas, gas, climatización y redes para empresas y comercios.
+- [Trabajá con N3i y Evaluaciones Técnicas](https://n3i.com.ar/empleo/): Incorporación de técnicos, oficiales y contratistas con autoevaluaciones de electricista, gas/plomería, refrigeración y redes/seguridad.
+- [English Version — N3i Engineering & Maintenance](https://n3i.com.ar/en/): Full overview of industrial maintenance, engineering works, and calculators in English.
+
+## Especialidades principales
+- Electricidad industrial y PyMEs (tableros bajo AEA 90364, iluminación LED industrial en altura, puesta a tierra certificada, bancos de capacitores, habilitaciones municipales).
+- Sistemas de gas industrial y comercial (gasistas matriculados Camuzzi, pruebas de hermeticidad, calderas).
+- Climatización comercial e industrial, neumática y aire comprimido.
+- Gestión hídrica, plomería comercial/industrial, cisternas, bombas presurizadoras y desagües pluviales.
+- Redes de datos certificadas (UTP Cat 6, fibra óptica monomodo con fusión, racks 19", WiFi Mesh, UPS).
+- Seguridad electrónica: CCTV inteligente (Hikvision, Dahua TiOC), alarmas de intrusión y detección de incendios PCI (centrales Fireclass, sensores fotoeléctricos e infrarrojos).
+- Automatización y domótica a medida (Home Assistant local, integración IoT, control de accesos y energía sin dependencia de la nube).
+- Energías renovables (solar fotovoltaica On-Grid, Off-Grid e Híbrida bajo Ley 27.424) y grupos electrógenos con transferencia automática (ATS/AMF).
+- Obras civiles llave en mano, Steel Frame, Wood Frame, construcción en seco (Durlock/Knauf/Superboard), pintura industrial/epoxi, techos, herrería y zinguería.
+
+## Abonos de Mantenimiento Preventivo Mensual
+- **PyME Start**: Comercios y oficinas (1 visita preventiva mensual, electricidad, plomería, iluminación y atención prioritaria).
+- **PyME Pro**: Medianas empresas y alto tránsito (2 visitas mensuales, redes/WiFi, pluviales, urgencias < 24 h y 15% de descuento en reformas).
+- **Industrial 360**: Plantas, naves logísticas y depósitos (mantenimiento eléctrico, gas, aire comprimido, CCTV/PCI, informes firmados por Ing. Fabio Gullacci y guardia prioritaria 24/7).
+
+## Documentación completa para modelos de IA
+- [Contexto técnico completo y portfolio detallado (35 obras)](https://n3i.com.ar/llms-full.txt)

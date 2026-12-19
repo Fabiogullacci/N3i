@@ -16,25 +16,40 @@ const obrasPorCategoria = obrasData.obras.reduce((acc, obra) => {
 
 const obrasSchema = JSON.stringify({
   "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "@id": "https://n3i.com.ar/obras/#webpage",
-  "url": "https://n3i.com.ar/obras/",
-  "name": "Portfolio de Obras y Proyectos Ejecutados | N3i",
-  "description": "Casos de éxito y proyectos de ingeniería civil, tableros eléctricos, Steel Frame y refacciones comerciales ejecutadas por N3i en Bahía Blanca.",
-  "publisher": {
-    "@type": "LocalBusiness",
-    "name": "N3i Engineering & Maintenance",
-    "url": "https://n3i.com.ar"
-  },
-  "mainEntity": {
-    "@type": "ItemList",
-    "itemListElement": (obrasData.obras || []).slice(0, 10).map((obra, index) => ({
-      "@type": "ListItem",
-      "position": index + 1,
-      "name": obra.title,
-      "description": obra.description ? obra.description.replace(/#\w+/g, '').trim() : obra.title
-    }))
-  }
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://n3i.com.ar/obras/#webpage",
+      "url": "https://n3i.com.ar/obras/",
+      "name": "Portfolio de Obras y Proyectos Ejecutados | N3i",
+      "description": "Casos de éxito y proyectos de ingeniería civil, tableros eléctricos, Steel Frame, redes, incendios y refacciones comerciales ejecutadas por N3i en Bahía Blanca.",
+      "inLanguage": "es-AR",
+      "publisher": {
+        "@type": "LocalBusiness",
+        "@id": "https://n3i.com.ar/#organization",
+        "name": "N3i Engineering & Maintenance",
+        "url": "https://n3i.com.ar"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "numberOfItems": (obrasData.obras || []).length,
+        "itemListElement": (obrasData.obras || []).map((obra, index) => ({
+          "@type": "ListItem",
+          "position": index + 1,
+          "name": (obra.title || '').trim(),
+          "description": `${obra.category ? obra.category + ' — ' : ''}${obra.location ? obra.location + ': ' : ''}${obra.description ? obra.description.replace(/(?:\r?\n)*#\w[\w-]*(?:\s+#\w[\w-]*)*\s*$/g, '').trim() : obra.title}`
+        }))
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://n3i.com.ar/obras/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://n3i.com.ar/" },
+        { "@type": "ListItem", "position": 2, "name": "Portfolio de Obras", "item": "https://n3i.com.ar/obras/" }
+      ]
+    }
+  ]
 });
 ---
 <Layout 

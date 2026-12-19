@@ -33,12 +33,51 @@ const obrasPorCategoria = obrasData.obras.reduce((acc, obra) => {
   acc[translatedCat].push(obra);
   return acc;
 }, {});
+
+const enWorksSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://n3i.com.ar/en/works/#webpage",
+      "url": "https://n3i.com.ar/en/works/",
+      "name": "Portfolio of Engineering & Construction Works | N3i",
+      "description": "Completed industrial maintenance, electrical panel, Steel Frame, networking, fire alarm, and turnkey commercial projects by N3i in Bahía Blanca, Argentina.",
+      "inLanguage": "en",
+      "publisher": {
+        "@type": "LocalBusiness",
+        "@id": "https://n3i.com.ar/#organization",
+        "name": "N3i Engineering & Maintenance",
+        "url": "https://n3i.com.ar"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "numberOfItems": (obrasData.obras || []).length,
+        "itemListElement": (obrasData.obras || []).map((obra, index) => ({
+          "@type": "ListItem",
+          "position": index + 1,
+          "name": (obra.title || '').trim(),
+          "description": `${categoryTranslations[obra.category] || obra.category || 'Engineering'} — ${obra.location || 'Bahía Blanca'}`
+        }))
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://n3i.com.ar/en/works/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://n3i.com.ar/en/" },
+        { "@type": "ListItem", "position": 2, "name": "Portfolio of Works", "item": "https://n3i.com.ar/en/works/" }
+      ]
+    }
+  ]
+});
 ---
 <Layout 
-  title="Portfolio of Works | N3i Engineering & Maintenance" 
-  description="Gallery of recent works and projects." 
+  title="Portfolio of Engineering & Construction Works | N3i Bahía Blanca" 
+  description="Success cases and completed engineering, electrical, Steel Frame, fire detection, networking, and turnkey commercial projects by N3i in Bahía Blanca." 
   lang="en"
   image="/assets/img/obra_zelarrayan_1.jpg"
+  schemaJson={enWorksSchema}
 >
   <Header lang="en" />
   <!-- Obras Destacadas Section -->
