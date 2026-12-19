@@ -1904,11 +1904,14 @@ textarea.form-control {
     right: -100%;
     width: 80%;
     height: 100vh;
+    height: 100dvh;
     background-color: var(--bg-secondary);
     border-left: 1px solid var(--border-color);
     flex-direction: column;
-    justify-content: center;
-    gap: 40px;
+    justify-content: flex-start;
+    padding: 84px 24px 32px 24px;
+    gap: 14px;
+    overflow-y: auto;
     transition: var(--transition-smooth);
     z-index: 1050;
     box-shadow: -20px 0 40px rgba(0,0,0,0.5);

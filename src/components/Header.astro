@@ -15,13 +15,11 @@ const t = {
     link_nosotros: "/#nosotros",
     link_servicios: "/#servicios",
     link_abonos: "/#abonos",
-    link_obras: "/obras",
-    link_herramientas: "/herramientas",
+    link_obras: "/obras/",
+    link_herramientas: "/herramientas/",
     link_clientes: "/#clientes",
     link_contacto: "/#contacto",
-    link_portal: "/portal",
-    link_en: "/en",
-    link_es: "/"
+    link_portal: "/portal/",
   },
   en: {
     inicio: "Home",
@@ -32,20 +30,31 @@ const t = {
     herramientas: "Tools",
     clientes: "Clients",
     contacto: "Contact",
-    link_inicio: "/en#inicio",
-    link_nosotros: "/en#nosotros",
-    link_servicios: "/en#servicios",
-    link_abonos: "/en#abonos",
-    link_obras: "/en/works",
-    link_herramientas: "/en/tools",
-    link_clientes: "/en#clientes",
-    link_contacto: "/en#contacto",
-    link_portal: "/portal",
-    link_en: "/en",
+    link_inicio: "/en/#inicio",
+    link_nosotros: "/en/#nosotros",
+    link_servicios: "/en/#servicios",
+    link_abonos: "/en/#abonos",
+    link_obras: "/en/works/",
+    link_herramientas: "/en/tools/",
+    link_clientes: "/en/#clientes",
+    link_contacto: "/en/#contacto",
+    link_portal: "/portal/",
   }
 }[lang];
 
 const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
+const pagePairs: Record<string, { es: string; en: string }> = {
+  '/': { es: '/', en: '/en/' },
+  '/en': { es: '/', en: '/en/' },
+  '/obras': { es: '/obras/', en: '/en/works/' },
+  '/en/works': { es: '/obras/', en: '/en/works/' },
+  '/herramientas': { es: '/herramientas/', en: '/en/tools/' },
+  '/en/tools': { es: '/herramientas/', en: '/en/tools/' },
+  '/empleo': { es: '/empleo/', en: '/en/jobs/' },
+  '/en/jobs': { es: '/empleo/', en: '/en/jobs/' },
+};
+const langLinks = pagePairs[currentPath] || { es: '/', en: '/en/' };
+
 const isHome = currentPath === '/' || currentPath === '/en';
 const isObras = currentPath === '/obras' || currentPath === '/en/works';
 const isHerramientas = currentPath === '/herramientas' || currentPath === '/en/tools';
@@ -62,15 +71,15 @@ const isHerramientas = currentPath === '/herramientas' || currentPath === '/en/t
     
     <div class="header-actions">
       <div class="lang-switcher-mobile" id="lang-switcher-mobile-header">
-        <a href={t.link_es} class="lang-flag" title="Español (Argentina)">
+        <a href={langLinks.es} class={`lang-flag ${lang === 'es' ? 'active' : ''}`} title="Español (Argentina)">
           <img src="https://flagcdn.com/w20/ar.png" alt="Argentina" width="20" height="15">
         </a>
         <span class="lang-divider">|</span>
-        <a href={t.link_en} class="lang-flag" title="English (US)">
+        <a href={langLinks.en} class={`lang-flag ${lang === 'en' ? 'active' : ''}`} title="English (US)">
           <img src="https://flagcdn.com/w20/us.png" alt="USA" width="20" height="15">
         </a>
       </div>
-      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú de navegación">
+      <button class="menu-toggle" id="menu-toggle" aria-label={lang === 'en' ? 'Open navigation menu' : 'Abrir menú de navegación'}>
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <line x1="3" y1="12" x2="21" y2="12"></line>
           <line x1="3" y1="6" x2="21" y2="6"></line>
@@ -91,11 +100,11 @@ const isHerramientas = currentPath === '/herramientas' || currentPath === '/en/t
         <li><a href={t.link_contacto} class="nav-link">{t.contacto}</a></li>
         <li class="lang-switcher-container">
           <div class="lang-switcher">
-            <a href={t.link_es} class="lang-btn" title="Español (Argentina)">
+            <a href={langLinks.es} class={`lang-btn ${lang === 'es' ? 'active' : ''}`} title="Español (Argentina)">
               <img src="https://flagcdn.com/w20/ar.png" alt="Argentina" width="20" height="15">
             </a>
             <span class="lang-divider">|</span>
-            <a href={t.link_en} class="lang-btn" title="English (US)">
+            <a href={langLinks.en} class={`lang-btn ${lang === 'en' ? 'active' : ''}`} title="English (US)">
               <img src="https://flagcdn.com/w20/us.png" alt="USA" width="20" height="15">
             </a>
           </div>
