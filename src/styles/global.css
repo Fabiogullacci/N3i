@@ -216,6 +216,7 @@ p {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 24px;
 }
 
 .logo {
@@ -223,6 +224,7 @@ p {
   align-items: center;
   text-decoration: none;
   gap: 12px;
+  flex-shrink: 0;
 }
 
 .logo img {
@@ -257,7 +259,7 @@ p {
 .nav-menu {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 16px;
   list-style: none;
 }
 
