@@ -229,25 +229,31 @@ const schemaData = JSON.stringify({
       </div>
 
       <div class="hero-visual hero-portada-visual">
-        <figure class="hero-selu-figure">
-          <div class="hero-selu-frame">
-            <img
-              src="/assets/img/hero-speed-540.webp"
-              srcset="/assets/img/hero-speed-360.webp 360w, /assets/img/hero-speed-540.webp 540w, /assets/img/hero-speed-900.webp 900w"
-              sizes="(max-width: 768px) min(calc(100vw - 32px), 340px), 440px"
-              alt="Centro logístico de Speed Business en Bahía Blanca — Obra llave en mano ejecutada por N3i"
-              width="1080"
-              height="1080"
-              loading="eager"
-              fetchpriority="high"
-              decoding="async"
-            />
-          </div>
-          <figcaption class="hero-selu-caption">
-            <span class="hero-selu-dot" aria-hidden="true"></span>
-            Obra llave en mano · Centro logístico de Speed Business, Bahía Blanca
-          </figcaption>
-        </figure>
+        <a
+          href="/obras/"
+          class="hero-selu-link"
+          aria-label="Ver obras realizadas"
+        >
+          <figure class="hero-selu-figure">
+            <div class="hero-selu-frame">
+              <img
+                src="/assets/img/hero-speed-540.webp"
+                srcset="/assets/img/hero-speed-360.webp 360w, /assets/img/hero-speed-540.webp 540w, /assets/img/hero-speed-900.webp 900w"
+                sizes="(max-width: 768px) min(calc(100vw - 32px), 340px), 440px"
+                alt="Centro logístico de Speed Business en Bahía Blanca — Obra llave en mano ejecutada por N3i"
+                width="1080"
+                height="1080"
+                loading="eager"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </div>
+            <figcaption class="hero-selu-caption">
+              <span class="hero-selu-dot" aria-hidden="true"></span>
+              Obra llave en mano · Centro logístico de Speed Business, Bahía Blanca
+            </figcaption>
+          </figure>
+        </a>
       </div>
     </div>
   </section>
@@ -1377,15 +1383,40 @@ const schemaData = JSON.stringify({
     align-items: center;
   }
 
-  .hero-selu-figure {
+  .hero-selu-link {
+    display: block;
     width: 100%;
     max-width: 440px;
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .hero-selu-link:hover .hero-selu-figure {
+    border-color: var(--accent);
+  }
+
+  .hero-selu-link:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+  }
+
+  .hero-selu-link:focus-visible .hero-selu-figure {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 4px rgba(140, 198, 63, 0.25), 0 24px 52px rgba(0, 0, 0, 0.55);
+  }
+
+  .hero-selu-figure {
+    width: 100%;
     margin: 0;
     background: rgba(17, 20, 22, 0.82);
     border: 1px solid rgba(140, 198, 63, 0.24);
     border-radius: var(--radius-md);
     overflow: hidden;
     box-shadow: 0 24px 52px rgba(0, 0, 0, 0.55);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
   }
 
   .hero-selu-frame {
@@ -1564,9 +1595,13 @@ const schemaData = JSON.stringify({
       overflow: visible;
     }
 
-    .hero-selu-figure {
+    .hero-selu-link {
       max-width: 340px;
       margin: 0 auto;
+    }
+
+    .hero-selu-figure {
+      margin: 0;
     }
 
     .hero-selu-frame {
