@@ -303,21 +303,36 @@ const bulbs = Array.from({ length: 18 }, (_, i) => {
     }
 
     .n3i-fiestas-card {
-      bottom: calc(152px + env(safe-area-inset-bottom, 0px));
-      left: 14px;
-      right: 14px;
+      bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+      left: 12px;
+      right: 74px;
       width: auto;
       max-width: none;
-      padding: 12px 14px;
+      padding: 8px 10px;
+      border-radius: 10px;
+    }
+
+    .n3i-fiestas-card-header {
+      margin-bottom: 2px;
+    }
+
+    .n3i-fiestas-badge {
+      font-size: 0.62rem;
+    }
+
+    .n3i-fiestas-close {
+      width: 24px;
+      height: 24px;
     }
 
     .n3i-fiestas-title {
-      font-size: 0.88rem;
+      font-size: 0.8rem;
+      margin: 0;
+      line-height: 1.25;
     }
 
     .n3i-fiestas-body {
-      font-size: 0.75rem;
-      line-height: 1.42;
+      display: none;
     }
   }
 

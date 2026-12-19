@@ -1,0 +1,449 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+const canonicalUrl = 'https://n3i.com.ar/electricidad-industrial-tableros-bahia-blanca/';
+const whatsappUrl =
+  'https://wa.me/5492914168232?text=Hola%20N3i%2C%20quisiera%20pedir%20presupuesto%20por%20electricidad%20industrial%20y%20tableros%20en%20Bah%C3%ADa%20Blanca.';
+
+const serviceSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Service',
+      '@id': `${canonicalUrl}#service`,
+      name: 'Electricidad industrial y tableros en Bahía Blanca',
+      url: canonicalUrl,
+      serviceType: 'Diseño, montaje y renovación de tableros eléctricos, instalaciones industriales y habilitaciones eléctricas bajo AEA 90364',
+      description:
+        'Servicio de electricidad industrial, armado y renovación de tableros eléctricos bajo norma AEA 90364, medición de puesta a tierra, iluminación LED industrial y habilitaciones en Bahía Blanca.',
+      areaServed: [
+        { '@type': 'City', name: 'Bahía Blanca' },
+        { '@type': 'City', name: 'Ingeniero White' },
+        { '@type': 'City', name: 'Punta Alta' },
+        { '@type': 'Place', name: 'Zona Franca Coronel Rosales' },
+        { '@type': 'City', name: 'Sierra de la Ventana' },
+        { '@type': 'City', name: 'Monte Hermoso' },
+      ],
+      provider: {
+        '@type': 'LocalBusiness',
+        '@id': 'https://n3i.com.ar/#organization',
+        name: 'N3i Engineering & Maintenance',
+        url: 'https://n3i.com.ar/',
+        telephone: '+5492914168232',
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${canonicalUrl}#breadcrumb`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Inicio', item: 'https://n3i.com.ar/' },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Electricidad industrial y tableros en Bahía Blanca',
+          item: canonicalUrl,
+        },
+      ],
+    },
+  ],
+});
+---
+
+<Layout
+  title="Electricidad Industrial y Tableros en Bahía Blanca | N3i Engineering & Maintenance"
+  description="Diseño, armado y renovación de tableros eléctricos bajo norma AEA 90364, iluminación LED industrial, medición de puesta a tierra y habilitaciones eléctricas en Bahía Blanca."
+  image="/assets/img/obra_1780443835882_img_1.webp"
+  canonicalUrl={canonicalUrl}
+  schemaJson={serviceSchema}
+>
+  <Header />
+
+  <main>
+    <!-- Hero del servicio -->
+    <section class="service-landing-hero">
+      <div class="container">
+        <nav class="service-breadcrumb" aria-label="Ruta de navegación">
+          <a href="/">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <a href="/#servicios">Servicios</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Electricidad industrial y tableros</span>
+        </nav>
+
+        <div class="service-hero-body">
+          <span class="section-subtitle">Normativa AEA 90364 · Bahía Blanca</span>
+          <h1 class="service-landing-title text-gradient">
+            Electricidad industrial y tableros en Bahía Blanca
+          </h1>
+          <p class="service-landing-lead">
+            Diseñamos, renovamos y ponemos en regla tableros eléctricos, tendidos de potencia, iluminación LED industrial y puestas a tierra para plantas, depósitos y comercios con profesionales matriculados.
+          </p>
+          <div class="service-hero-actions">
+            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Pedir presupuesto por WhatsApp
+              <span class="btn-icon" aria-hidden="true">➔</span>
+            </a>
+            <a href="/obras/" class="btn btn-secondary">
+              Ver obras realizadas
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Qué problema resuelve -->
+    <section class="section">
+      <div class="container">
+        <div class="service-two-col">
+          <div>
+            <span class="section-subtitle">Qué problema resolvemos</span>
+            <h2 class="section-title">Seguridad eléctrica, continuidad y instalaciones en regla</h2>
+            <p class="section-desc" style="margin-bottom: 18px;">
+              Muchos galpones, talleres y locales operan con tableros antiguos sin identificación de circuitos, ausencia de interruptores diferenciales, protecciones subdimensionadas o desbalance de fases que generan cortes, riesgo para el personal y rechazos en inspecciones.
+            </p>
+            <p class="section-desc">
+              N3i releva la instalación existente y ejecuta la adecuación completa bajo la reglamentación <strong>AEA 90364</strong>: protecciones termomagnéticas y diferenciales coordinadas, cableado identificado por color reglamentario, medición de puesta a tierra con instrumental calibrado y documentación técnica lista para habilitación.
+            </p>
+          </div>
+
+          <div class="about-card">
+            <h3 class="about-card-title">Cuándo conviene intervenir tu instalación</h3>
+            <ul class="about-card-list">
+              <li>Tableros con anotaciones provisorias, sin diferenciales de 30 mA o sin trazabilidad de circuitos.</li>
+              <li>Necesidad de habilitación eléctrica ante Electromecánica de la Municipalidad de Bahía Blanca o cambio de titularidad de medidor trifásico.</li>
+              <li>Ampliación de potencia, incorporación de maquinaria o recargos por energía reactiva (factor de potencia).</li>
+              <li>Instalación de grupos electrógenos con transferencia automática (ATS/AMF) o estabilizadores trifásicos.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Qué incluye el servicio -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 42px;">
+          <span class="section-subtitle">Alcance técnico</span>
+          <h2 class="section-title">Qué incluye el servicio eléctrico e industrial</h2>
+          <p class="section-desc">
+            Ejecución llave en mano con materiales de primera línea, personal matriculado y respaldo técnico en cada etapa.
+          </p>
+        </div>
+
+        <div class="service-scope-grid">
+          <article class="about-card">
+            <h3 class="about-card-title">Tableros principales y seccionales</h3>
+            <p class="section-desc">
+              Armado y renovación de tableros sobre riel DIN con corte general tetrapolar, interruptores termomagnéticos y diferenciales de alta sensibilidad (30 mA), borneras numeradas y peinado de conductores en canaleta.
+            </p>
+          </article>
+
+          <article class="about-card">
+            <h3 class="about-card-title">Puesta a tierra y habilitaciones</h3>
+            <p class="section-desc">
+              Medición de resistencia de puesta a tierra mediante telurímetro digital calibrado y elaboración de documentación técnica para el Certificado de Aptitud Eléctrica ante el Colegio de Técnicos y la Municipalidad de Bahía Blanca.
+            </p>
+          </article>
+
+          <article class="about-card">
+            <h3 class="about-card-title">Iluminación industrial LED y tendidos</h3>
+            <p class="section-desc">
+              Tendido de baja y media tensión, bandejas portacables y montaje de campanas y reflectores LED de alta eficiencia en altura mediante plataforma elevadora tijera.
+            </p>
+          </article>
+
+          <article class="about-card">
+            <h3 class="about-card-title">Respaldo energético y factor de potencia</h3>
+            <p class="section-desc">
+              Instalación llave en mano de grupos electrógenos a gas con tablero de transferencia automática (AMF/ATS), estabilizadores de tensión trifásicos y corrección del factor de potencia.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Caso real publicado en el portafolio -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 36px;">
+          <span class="section-subtitle">Caso real publicado</span>
+          <h2 class="section-title">Renovación integral de tablero eléctrico general en Bahía Blanca</h2>
+        </div>
+
+        <div class="service-case-card">
+          <div class="service-case-media service-case-media-portrait">
+            <img
+              src="/assets/img/obra_1780443835882_img_1.webp"
+              alt="Tablero eléctrico general renovado por N3i con protecciones Schneider Electric y cableado ordenado bajo norma AEA 90364 en Dietrich S.A., Bahía Blanca"
+              width="449"
+              height="599"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="service-case-content">
+            <span class="service-case-tag">Electricidad e Iluminación Industrial · Hipólito Yrigoyen 4612, Bahía Blanca</span>
+            <h3 class="service-case-title">Dietrich S.A. — Renovación de Tablero General</h3>
+            <p class="section-desc" style="margin-bottom: 16px;">
+              Se reemplazó completamente el equipamiento anterior —que carecía de diferenciales e identificación normalizada— por protecciones de línea <strong>Schneider Electric</strong>: interruptor general tetrapolar, termomagnéticas por circuito (10A, 16A, 20A y 32A) e interruptores diferenciales de 30 mA sobre riel DIN.
+            </p>
+            <p class="section-desc" style="margin-bottom: 22px;">
+              El cableado fue reordenado con código de colores reglamentario y borneras numeradas cumpliendo con la reglamentación <strong>AEA 90364</strong>. También realizamos instalaciones y habilitaciones completas en naves industriales como <strong>Transporte Sierra SRL</strong> (nave de 80 × 20 m en Bahía Blanca).
+            </p>
+            <div class="service-hero-actions">
+              <a href="/obras/" class="btn btn-secondary">Ver todos los casos en /obras/</a>
+              <a href="/herramientas/#calc-tableros" class="btn btn-outline">Abrir calculadoras eléctricas</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Zona de cobertura y cierre -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="service-two-col">
+          <div>
+            <span class="section-subtitle">Zona de trabajo</span>
+            <h2 class="section-title">Dónde trabajamos</h2>
+            <p class="section-desc" style="margin-bottom: 16px;">
+              Ejecutamos obras eléctricas industriales y comerciales en <strong>Bahía Blanca</strong> y localidades de la región: <strong>Ingeniero White, Punta Alta, Zona Franca Coronel Rosales, General Daniel Cerri, Sierra de la Ventana y Monte Hermoso</strong>.
+            </p>
+            <p class="section-desc">
+              Si además buscás soporte mensual preventivo para tus instalaciones, conocé nuestro servicio de{' '}
+              <a href="/mantenimiento-pymes-bahia-blanca/" class="service-inline-accent">
+                mantenimiento para PyMEs en Bahía Blanca
+              </a>.
+            </p>
+          </div>
+
+          <div class="about-card service-cta-box">
+            <h3 class="about-card-title">Solicitá un relevamiento eléctrico</h3>
+            <p class="section-desc" style="margin-bottom: 22px;">
+              Escribinos por WhatsApp con el tipo de tablero, potencia o habilitación que necesitás resolver y coordinamos la evaluación técnica.
+            </p>
+            <div class="service-cta-stack">
+              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Pedir presupuesto por WhatsApp
+                <span class="btn-icon" aria-hidden="true">➔</span>
+              </a>
+              <a href="/#contacto" class="btn btn-secondary">
+                Ir al formulario de contacto
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>
+
+<style>
+  .service-landing-hero {
+    padding: calc(var(--nav-height) + 28px) 0 60px 0;
+    background: radial-gradient(circle at 75% 20%, rgba(140, 198, 63, 0.08) 0%, rgba(10, 12, 13, 0.92) 60%, var(--bg-primary) 100%);
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .service-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 22px;
+  }
+
+  .service-breadcrumb a {
+    color: var(--text-secondary);
+    text-decoration: none;
+  }
+
+  .service-breadcrumb a:hover {
+    color: var(--accent);
+  }
+
+  .service-hero-body {
+    max-width: 780px;
+  }
+
+  .service-landing-title {
+    font-size: clamp(1.9rem, 4.4vw, 3.35rem);
+    font-weight: 900;
+    line-height: 1.12;
+    margin-bottom: 18px;
+  }
+
+  .service-landing-lead {
+    font-size: clamp(1rem, 1.5vw, 1.18rem);
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 28px;
+    max-width: 660px;
+  }
+
+  .service-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+  }
+
+  .service-two-col {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px;
+    align-items: start;
+  }
+
+  .service-scope-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .service-case-card {
+    display: grid;
+    grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+    gap: 32px;
+    align-items: center;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 28px;
+  }
+
+  .service-case-media-portrait {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: #111416;
+  }
+
+  .service-case-media-portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .service-case-tag {
+    display: inline-block;
+    font-family: var(--font-title);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+    margin-bottom: 10px;
+  }
+
+  .service-case-title {
+    font-size: 1.45rem;
+    margin-bottom: 14px;
+  }
+
+  .service-inline-accent {
+    color: var(--accent);
+    text-decoration: underline;
+    font-weight: 600;
+  }
+
+  .service-cta-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  @media (max-width: 992px) {
+    .service-two-col,
+    .service-scope-grid,
+    .service-case-card {
+      grid-template-columns: 1fr;
+    }
+
+    .service-case-media-portrait {
+      max-width: 340px;
+      margin: 0 auto;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .service-landing-hero {
+      padding: 78px 0 36px 0;
+    }
+
+    .service-breadcrumb {
+      font-size: 0.78rem;
+      margin-bottom: 12px;
+    }
+
+    .service-landing-title {
+      font-size: clamp(1.48rem, 6vw, 2.15rem);
+      margin-bottom: 12px;
+    }
+
+    .service-landing-lead {
+      font-size: 0.94rem;
+      line-height: 1.48;
+      margin-bottom: 18px;
+    }
+
+    .service-hero-actions {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 10px;
+    }
+
+    .service-case-card {
+      padding: 18px;
+      gap: 20px;
+    }
+  }
+
+  @media (max-width: 380px) {
+    .service-landing-hero {
+      padding: 68px 0 28px 0;
+    }
+
+    .service-breadcrumb {
+      font-size: 0.72rem;
+      gap: 5px;
+      margin-bottom: 6px;
+    }
+
+    .service-landing-hero .section-subtitle {
+      font-size: 11px;
+      margin-bottom: 4px;
+    }
+
+    .service-landing-title {
+      font-size: 1.32rem;
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+
+    .service-landing-lead {
+      font-size: 0.84rem;
+      line-height: 1.36;
+      margin-bottom: 12px;
+    }
+
+    .service-hero-actions {
+      gap: 8px;
+    }
+
+    .service-hero-actions .btn {
+      padding: 10px 14px;
+      min-height: 46px;
+      font-size: 0.86rem;
+    }
+  }
+</style>

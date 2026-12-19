@@ -37,6 +37,8 @@ const llmsTxt = `# N3i Engineering & Maintenance
 
 ## Páginas principales
 - [Inicio — Servicios y Abonos de Mantenimiento](https://n3i.com.ar/): Catálogo completo de 14 especialidades industriales, comerciales y residenciales, planes mensuales PyME/Industrial y preguntas frecuentes.
+- [Mantenimiento para PyMEs en Bahía Blanca](https://n3i.com.ar/mantenimiento-pymes-bahia-blanca/): Servicio integral de mantenimiento preventivo y correctivo para comercios, oficinas, PyMEs y depósitos en Bahía Blanca con un solo responsable técnico.
+- [Electricidad Industrial y Tableros en Bahía Blanca](https://n3i.com.ar/electricidad-industrial-tableros-bahia-blanca/): Diseño, armado y renovación de tableros eléctricos bajo norma AEA 90364, iluminación LED industrial, puesta a tierra certificada y habilitaciones municipales.
 - [Portfolio de Obras Ejecutadas (${obras.length} casos reales)](https://n3i.com.ar/obras/): Proyectos llave en mano y mantenimientos documentados para industrias, bancos, concesionarias, estaciones de servicio y comercios en Bahía Blanca.
 - [Suite de 19 Calculadoras Técnicas Online Gratuitas](https://n3i.com.ar/herramientas/): Herramientas de ingeniería para auditoría de factura eléctrica (cos φ y energía reactiva), sección de cables AEA 90364, tableros DIN, frigorías, gas Camuzzi, Durlock, solar fotovoltaico, hidráulica, CCTV e incendios.
 - [Auditoría Express de Infraestructura](https://n3i.com.ar/auditoria/): Diagnóstico gratuito de riesgo en instalaciones eléctricas, gas, climatización y redes para empresas y comercios.

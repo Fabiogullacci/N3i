@@ -1838,15 +1838,59 @@ textarea.form-control {
   .header {
     height: 70px;
   }
+
+  .header .container {
+    gap: 10px;
+  }
+
+  .logo {
+    gap: 8px;
+    flex-shrink: 1;
+    min-width: 0;
+  }
+
+  .logo img,
+  .header.scrolled .logo img {
+    height: 46px;
+    width: auto;
+    flex-shrink: 0;
+  }
+
+  .logo-text {
+    font-size: 1.02rem;
+    line-height: 1.1;
+    min-width: 0;
+  }
+
+  .logo-text span {
+    font-size: 0.72rem;
+    margin-top: 0;
+    letter-spacing: 0.2px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
   
   .menu-toggle {
-    display: block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
     z-index: 1100;
+    flex-shrink: 0;
   }
 
   /* Show the header-actions wrapper (lang flag + hamburger) */
   .header-actions {
     display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  .lang-switcher-mobile {
+    padding: 4px 8px;
+    gap: 5px;
   }
 
   /* Hide lang switcher from inside the sliding nav on mobile */
@@ -2130,6 +2174,32 @@ textarea.form-control {
 
 /* ── Extra-small screens (< 480px) ── */
 @media (max-width: 480px) {
+  .header .container {
+    gap: 8px;
+  }
+
+  .logo img,
+  .header.scrolled .logo img {
+    height: 38px;
+  }
+
+  .logo-text {
+    font-size: 0.96rem;
+  }
+
+  .logo-text span {
+    font-size: 0.64rem;
+  }
+
+  .header-actions {
+    gap: 4px;
+  }
+
+  .lang-switcher-mobile {
+    padding: 4px 6px;
+    gap: 4px;
+  }
+
   .section {
     padding: 48px 0;
   }
@@ -2416,18 +2486,21 @@ textarea.form-control {
 /* OptimizaciÃ³n Mobile-First para BotÃ³n Flotante */
 @media (max-width: 768px) {
   .floating-emergency-btn {
-    bottom: 15px;
-    right: 15px;
-    padding: 10px;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+    right: calc(12px + env(safe-area-inset-right, 0px));
+    padding: 5px;
     border-radius: 50%;
   }
   .floating-btn-badge {
     display: none; /* Ocultar texto en mÃ³viles para ahorrar espacio */
   }
   .floating-btn-icon {
-    width: 50px;
-    height: 50px;
-    font-size: 1.6rem;
+    width: 42px;
+    height: 42px;
+    font-size: 1.4rem;
+  }
+  .footer {
+    padding-bottom: 110px;
   }
 }
 
@@ -3487,9 +3560,15 @@ section[id],
    ========================================================================= */
 @media (max-width: 768px) {
   .copilot-floating-trigger {
-    bottom: calc(85px + env(safe-area-inset-bottom, 0px));
-    right: calc(15px + env(safe-area-inset-right, 0px));
-    padding: 6px 10px 6px 14px;
+    bottom: calc(74px + env(safe-area-inset-bottom, 0px));
+    right: calc(12px + env(safe-area-inset-right, 0px));
+    padding: 6px;
+    border-radius: 50%;
+    gap: 0;
+  }
+
+  .copilot-trigger-badge {
+    display: none;
   }
 
   .copilot-badge-sub {
@@ -3501,8 +3580,8 @@ section[id],
   }
 
   .copilot-trigger-icon {
-    width: 36px;
-    height: 36px;
+    width: 38px;
+    height: 38px;
   }
 
   .copilot-drag-handle {

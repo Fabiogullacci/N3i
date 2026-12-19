@@ -18,6 +18,8 @@ if exist herramientas rmdir /S /Q herramientas
 if exist obras rmdir /S /Q obras
 if exist portal rmdir /S /Q portal
 if exist downloads rmdir /S /Q downloads
+if exist mantenimiento-pymes-bahia-blanca rmdir /S /Q mantenimiento-pymes-bahia-blanca
+if exist electricidad-industrial-tableros-bahia-blanca rmdir /S /Q electricidad-industrial-tableros-bahia-blanca
 
 if exist index.html del /Q index.html
 if exist robots.txt del /Q robots.txt

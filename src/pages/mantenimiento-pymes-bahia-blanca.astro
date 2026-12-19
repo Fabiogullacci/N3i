@@ -1,0 +1,514 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+const canonicalUrl = 'https://n3i.com.ar/mantenimiento-pymes-bahia-blanca/';
+const whatsappUrl =
+  'https://wa.me/5492914168232?text=Hola%20N3i%2C%20quisiera%20consultar%20por%20el%20servicio%20de%20mantenimiento%20para%20PyMEs%20en%20Bah%C3%ADa%20Blanca.';
+
+const serviceSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Service',
+      '@id': `${canonicalUrl}#service`,
+      name: 'Mantenimiento para PyMEs en Bahía Blanca',
+      url: canonicalUrl,
+      serviceType: 'Mantenimiento preventivo y correctivo edilicio y técnico para PyMEs, comercios, oficinas y depósitos',
+      description:
+        'Servicio integral de mantenimiento preventivo, correctivo y reformas técnicas para PyMEs, locales comerciales, oficinas y depósitos en Bahía Blanca con un único responsable técnico.',
+      areaServed: [
+        { '@type': 'City', name: 'Bahía Blanca' },
+        { '@type': 'City', name: 'Ingeniero White' },
+        { '@type': 'City', name: 'Punta Alta' },
+        { '@type': 'Place', name: 'Zona Franca Coronel Rosales' },
+        { '@type': 'City', name: 'Sierra de la Ventana' },
+        { '@type': 'City', name: 'Monte Hermoso' },
+      ],
+      provider: {
+        '@type': 'LocalBusiness',
+        '@id': 'https://n3i.com.ar/#organization',
+        name: 'N3i Engineering & Maintenance',
+        url: 'https://n3i.com.ar/',
+        telephone: '+5492914168232',
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${canonicalUrl}#breadcrumb`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Inicio', item: 'https://n3i.com.ar/' },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Mantenimiento para PyMEs en Bahía Blanca',
+          item: canonicalUrl,
+        },
+      ],
+    },
+  ],
+});
+---
+
+<Layout
+  title="Mantenimiento para PyMEs en Bahía Blanca | N3i Engineering & Maintenance"
+  description="Mantenimiento preventivo y correctivo para PyMEs, comercios, oficinas y depósitos en Bahía Blanca. Electricidad, gas, plomería, redes, seguridad y obras con un solo responsable técnico."
+  image="/assets/img/obra_1784760782991_img_1.webp"
+  canonicalUrl={canonicalUrl}
+  schemaJson={serviceSchema}
+>
+  <Header />
+
+  <main>
+    <!-- Hero del servicio -->
+    <section class="service-landing-hero">
+      <div class="container">
+        <nav class="service-breadcrumb" aria-label="Ruta de navegación">
+          <a href="/">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <a href="/#servicios">Servicios</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Mantenimiento para PyMEs</span>
+        </nav>
+
+        <div class="service-hero-body">
+          <span class="section-subtitle">Soporte Continuo · Bahía Blanca</span>
+          <h1 class="service-landing-title text-gradient">
+            Mantenimiento para PyMEs en Bahía Blanca
+          </h1>
+          <p class="service-landing-lead">
+            Centralizá el mantenimiento preventivo, las reparaciones edilicias y las mejoras técnicas de tu local, oficina o depósito con un solo responsable y equipo matriculado.
+          </p>
+          <div class="service-hero-actions">
+            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Pedir presupuesto por WhatsApp
+              <span class="btn-icon" aria-hidden="true">➔</span>
+            </a>
+            <a href="/obras/" class="btn btn-secondary">
+              Ver obras realizadas
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Qué problema resuelve -->
+    <section class="section">
+      <div class="container">
+        <div class="service-two-col">
+          <div>
+            <span class="section-subtitle">Qué problema resolvemos</span>
+            <h2 class="section-title">Continuidad operativa sin coordinar gremios por separado</h2>
+            <p class="section-desc" style="margin-bottom: 18px;">
+              En un comercio, oficina corporativa o depósito, una falla eléctrica, una filtración en techos, un corte en la red de datos o una reparación urgente detienen la operación y consumen horas de gestión buscando distintos proveedores.
+            </p>
+            <p class="section-desc">
+              N3i funciona como un único punto de contacto técnico: planificamos visitas preventivas para evitar roturas costosas, respondemos ante urgencias y resolvemos desde reparaciones cotidianas hasta reformas llave en mano, con técnicos certificados, seguros vigentes (ART) y presupuestos transparentes.
+            </p>
+          </div>
+
+          <div class="about-card">
+            <h3 class="about-card-title">Beneficios para tu operación diaria</h3>
+            <ul class="about-card-list">
+              <li>Un solo responsable técnico para electricidad, gas, plomería, redes, seguridad y obra seca.</li>
+              <li>Mantenimiento preventivo programado para reducir fallas imprevistas y paradas operativas.</li>
+              <li>Documentación técnica y presupuestos claros adaptados a la escala de cada comercio o PyME.</li>
+              <li>Respaldo profesional dirigido por el Ing. Fabio Gullacci y equipo matriculado.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Qué incluye el servicio -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 42px;">
+          <span class="section-subtitle">Alcance técnico</span>
+          <h2 class="section-title">Qué incluye el servicio de mantenimiento</h2>
+          <p class="section-desc">
+            Trabajamos tanto por abono mensual preventivo como por intervenciones puntuales o reformas planificadas.
+          </p>
+        </div>
+
+        <div class="service-scope-grid">
+          <article class="about-card">
+            <h3 class="about-card-title">Instalaciones eléctricas e iluminación</h3>
+            <p class="section-desc">
+              Control preventivo de tableros, protecciones, cableado e iluminación LED en locales, oficinas y naves.
+            </p>
+          </article>
+
+          <article class="about-card">
+            <h3 class="about-card-title">Plomería, gas y techos</h3>
+            <p class="section-desc">
+              Mantenimiento de redes de agua, bombas presurizadoras, limpieza de desagües pluviales y canaletas, reparación de filtraciones e instalaciones de gas con gasistas matriculados (Camuzzi).
+            </p>
+          </article>
+
+          <article class="about-card">
+            <h3 class="about-card-title">Redes, conectividad y seguridad</h3>
+            <p class="section-desc">
+              Soporte en cableado estructurado UTP, WiFi, racks de comunicaciones, cámaras de videovigilancia (CCTV) y sistemas de alarmas e incendio.
+            </p>
+          </article>
+
+          <article class="about-card">
+            <h3 class="about-card-title">Obra seca, pintura y reformas</h3>
+            <p class="section-desc">
+              Adecuación de oficinas y locales con Durlock y Steel Frame, cielorrasos, pintura interior/exterior y trabajos de herrería y zinguería.
+            </p>
+          </article>
+        </div>
+
+        <div class="abonos-grid" style="margin-top: 42px;">
+          <div class="abono-card">
+            <span class="abono-badge">Básico</span>
+            <h3 class="abono-title">PyME Start</h3>
+            <p class="abono-price">Para pequeños comercios, oficinas y locales comerciales.</p>
+            <ul class="abono-features">
+              <li><span>✓</span> 1 visita mensual programada para mantenimiento preventivo</li>
+              <li><span>✓</span> Cobertura en plomería, electricidad y reparaciones menores</li>
+              <li><span>✓</span> Control preventivo de iluminación y cableado</li>
+              <li><span>✓</span> Atención telefónica prioritaria</li>
+              <li><span>✓</span> Presupuesto bonificado en reformas mayores</li>
+            </ul>
+            <a
+              href="https://wa.me/5492914168232?text=Hola%20N3i%2C%20quisiera%20consultar%20por%20el%20Abono%20PyME%20Start%20en%20Bah%C3%ADa%20Blanca."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary abono-btn"
+            >
+              Consultar por WhatsApp
+            </a>
+          </div>
+
+          <div class="abono-card premium-card">
+            <span class="abono-badge premium-badge">Más Elegido</span>
+            <h3 class="abono-title">PyME Pro</h3>
+            <p class="abono-price">Ideal para medianas empresas, oficinas corporativas y locales de alto tránsito.</p>
+            <ul class="abono-features">
+              <li><span>✓</span> 2 visitas mensuales de auditoría y soporte preventivo</li>
+              <li><span>✓</span> Mantenimiento de redes de datos, telefonía y conectividad WiFi</li>
+              <li><span>✓</span> Limpieza periódica de desagües pluviales y canaletas en techos</li>
+              <li><span>✓</span> Respuesta rápida ante urgencias técnicas en menos de 24 horas</li>
+              <li><span>✓</span> 15% de descuento en mano de obra para reformas, Steel Frame y pintura</li>
+            </ul>
+            <a
+              href="https://wa.me/5492914168232?text=Hola%20N3i%2C%20quisiera%20consultar%20por%20el%20Abono%20PyME%20Pro%20en%20Bah%C3%ADa%20Blanca."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary abono-btn"
+            >
+              Consultar por WhatsApp
+            </a>
+          </div>
+
+          <div class="abono-card">
+            <span class="abono-badge">Completo</span>
+            <h3 class="abono-title">Industrial 360</h3>
+            <p class="abono-price">Para depósitos, naves industriales, galpones y empresas de producción.</p>
+            <ul class="abono-features">
+              <li><span>✓</span> Mantenimiento preventivo integral de tableros eléctricos e instalaciones de gas</li>
+              <li><span>✓</span> Revisión correctiva periódica de compresores y redes neumáticas</li>
+              <li><span>✓</span> Auditoría técnica de cámaras de seguridad y sistemas contra incendios PCI</li>
+              <li><span>✓</span> Informes de estado firmados por profesionales matriculados (Ing. Fabio Gullacci)</li>
+              <li><span>✓</span> Cobertura de urgencias y fallas críticas con respuesta prioritaria 24/7</li>
+            </ul>
+            <a
+              href="https://wa.me/5492914168232?text=Hola%20N3i%2C%20quisiera%20consultar%20por%20el%20Abono%20Industrial%20360%20en%20Bah%C3%ADa%20Blanca."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary abono-btn"
+            >
+              Consultar por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Caso real publicado en el portafolio -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 36px;">
+          <span class="section-subtitle">Caso real publicado</span>
+          <h2 class="section-title">Centro logístico y oficinas operativas en Bahía Blanca</h2>
+        </div>
+
+        <div class="service-case-card">
+          <div class="service-case-media">
+            <img
+              src="/assets/img/obra_1784760782991_img_1.webp"
+              alt="Depósito Logística BHI — Speed Business SA (CREDIFIN Logística), oficinas en drywall, electricidad, red de datos y CCTV ejecutados por N3i"
+              width="1080"
+              height="1080"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="service-case-content">
+            <span class="service-case-tag">Obras llave en mano · Av. Alem 2478, Bahía Blanca</span>
+            <h3 class="service-case-title">Speed Business SA (CREDIFIN Logística)</h3>
+            <p class="section-desc" style="margin-bottom: 16px;">
+              El cliente necesitaba montar un centro operativo integral dentro de un depósito de gran envergadura con áreas de control, gerencia, seguridad y comunicaciones.
+            </p>
+            <p class="section-desc" style="margin-bottom: 22px;">
+              N3i ejecutó el proyecto llave en mano integrando oficinas en sistema Drywall, instalación eléctrica completa con iluminación LED, red de datos estructurada, videovigilancia con equipamiento Hikvision y sistema de alarmas Dahua Smart, entregando el sector operativo dentro de los plazos estipulados.
+            </p>
+            <div class="service-hero-actions">
+              <a href="/obras/" class="btn btn-secondary">Ver más casos en el portfolio</a>
+              <a href="/auditoria/" class="btn btn-outline">Hacer auditoría express gratuita</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Zona de cobertura y cierre -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="service-two-col">
+          <div>
+            <span class="section-subtitle">Zona de trabajo</span>
+            <h2 class="section-title">Dónde trabajamos</h2>
+            <p class="section-desc" style="margin-bottom: 16px;">
+              Operamos con base en <strong>Bahía Blanca</strong> y atendemos comercios, PyMEs, depósitos e industrias en toda la región: <strong>Ingeniero White, Punta Alta, Zona Franca Coronel Rosales, General Daniel Cerri, Sierra de la Ventana y Monte Hermoso</strong>.
+            </p>
+            <p class="section-desc">
+              ¿También necesitás renovar tableros o adecuaciones eléctricas? Visitá nuestra página de{' '}
+              <a href="/electricidad-industrial-tableros-bahia-blanca/" class="service-inline-accent">
+                electricidad industrial y tableros en Bahía Blanca
+              </a>.
+            </p>
+          </div>
+
+          <div class="about-card service-cta-box">
+            <h3 class="about-card-title">Coordiná una visita o presupuesto</h3>
+            <p class="section-desc" style="margin-bottom: 22px;">
+              Contanos qué tipo de establecimiento tenés y qué mantenimiento necesitás cubrir. Te respondemos por WhatsApp o mediante el formulario técnico.
+            </p>
+            <div class="service-cta-stack">
+              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Pedir presupuesto por WhatsApp
+                <span class="btn-icon" aria-hidden="true">➔</span>
+              </a>
+              <a href="/#contacto" class="btn btn-secondary">
+                Ir al formulario de contacto
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>
+
+<style>
+  .service-landing-hero {
+    padding: calc(var(--nav-height) + 28px) 0 60px 0;
+    background: radial-gradient(circle at 75% 20%, rgba(140, 198, 63, 0.08) 0%, rgba(10, 12, 13, 0.92) 60%, var(--bg-primary) 100%);
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .service-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 22px;
+  }
+
+  .service-breadcrumb a {
+    color: var(--text-secondary);
+    text-decoration: none;
+  }
+
+  .service-breadcrumb a:hover {
+    color: var(--accent);
+  }
+
+  .service-hero-body {
+    max-width: 780px;
+  }
+
+  .service-landing-title {
+    font-size: clamp(1.9rem, 4.4vw, 3.35rem);
+    font-weight: 900;
+    line-height: 1.12;
+    margin-bottom: 18px;
+  }
+
+  .service-landing-lead {
+    font-size: clamp(1rem, 1.5vw, 1.18rem);
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 28px;
+    max-width: 660px;
+  }
+
+  .service-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+  }
+
+  .service-two-col {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px;
+    align-items: start;
+  }
+
+  .service-scope-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .service-case-card {
+    display: grid;
+    grid-template-columns: minmax(0, 400px) minmax(0, 1fr);
+    gap: 32px;
+    align-items: center;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 28px;
+  }
+
+  .service-case-media {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: #111416;
+  }
+
+  .service-case-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .service-case-tag {
+    display: inline-block;
+    font-family: var(--font-title);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+    margin-bottom: 10px;
+  }
+
+  .service-case-title {
+    font-size: 1.45rem;
+    margin-bottom: 14px;
+  }
+
+  .service-inline-accent {
+    color: var(--accent);
+    text-decoration: underline;
+    font-weight: 600;
+  }
+
+  .service-cta-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  @media (max-width: 992px) {
+    .service-two-col,
+    .service-scope-grid,
+    .service-case-card {
+      grid-template-columns: 1fr;
+    }
+
+    .service-case-media {
+      max-width: 420px;
+      margin: 0 auto;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .service-landing-hero {
+      padding: 78px 0 36px 0;
+    }
+
+    .service-breadcrumb {
+      font-size: 0.78rem;
+      margin-bottom: 12px;
+    }
+
+    .service-landing-title {
+      font-size: clamp(1.48rem, 6vw, 2.15rem);
+      margin-bottom: 12px;
+    }
+
+    .service-landing-lead {
+      font-size: 0.94rem;
+      line-height: 1.48;
+      margin-bottom: 18px;
+    }
+
+    .service-hero-actions {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 10px;
+    }
+
+    .service-case-card {
+      padding: 18px;
+      gap: 20px;
+    }
+  }
+
+  @media (max-width: 380px) {
+    .service-landing-hero {
+      padding: 72px 0 30px 0;
+    }
+
+    .service-breadcrumb {
+      font-size: 0.72rem;
+      gap: 5px;
+      margin-bottom: 8px;
+    }
+
+    .service-landing-hero .section-subtitle {
+      font-size: 11px;
+      margin-bottom: 6px;
+    }
+
+    .service-landing-title {
+      font-size: 1.38rem;
+      line-height: 1.12;
+      margin-bottom: 8px;
+    }
+
+    .service-landing-lead {
+      font-size: 0.86rem;
+      line-height: 1.4;
+      margin-bottom: 14px;
+    }
+
+    .service-hero-actions {
+      gap: 8px;
+    }
+
+    .service-hero-actions .btn {
+      padding: 10px 14px;
+      min-height: 46px;
+      font-size: 0.86rem;
+    }
+  }
+</style>

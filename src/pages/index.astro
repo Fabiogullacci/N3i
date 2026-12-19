@@ -190,67 +190,64 @@ const schemaData = JSON.stringify({
 });
 ---
 <Layout 
-  title="N3i Engineering & Maintenance | Mantenimiento Industrial y Obras en Bahía Blanca" 
-  description="Soporte integral en mantenimiento preventivo, electricidad, gas, plomería, aire comprimido, redes de datos, seguridad, domótica y construcción Steel Frame llave en mano en Bahía Blanca. Más de 20 años de trayectoria con profesionales matriculados."
+  title="Mantenimiento y Obras Llave en Mano en Bahía Blanca | N3i Engineering & Maintenance" 
+  description="Un solo responsable para coordinar el mantenimiento, la obra llave en mano y las instalaciones técnicas de tu empresa en Bahía Blanca. Electricidad, gas, plomería, redes, seguridad y Steel Frame con profesionales matriculados."
   schemaJson={schemaData}
   canonicalUrl="https://n3i.com.ar/"
 >
 
   <Header />
   <!-- Hero Section -->
-  <section class="hero" id="inicio">
+  <section class="hero hero-portada" id="inicio">
     <div class="hero-bg"></div>
     <div class="hero-overlay"></div>
-    <div class="container">
-      <div class="hero-content reveal">
+    <div class="container hero-portada-grid">
+      <div class="hero-content hero-portada-content">
         <div class="hero-tag">
-          <span class="text-accent">●</span> Mantenimiento y Proyectos Industriales
+          <span class="text-accent">●</span> Bahía Blanca · Ingeniería y Mantenimiento
         </div>
-        <h1 class="hero-title text-gradient">
-          <span>Mantenimiento &</span>
-          <span>Ingeniería Técnica</span>
-          <span class="text-accent">para su Empresa.</span>
+        <h1 class="hero-title hero-portada-title text-gradient">
+          Mantenimiento y obras llave en mano en Bahía Blanca
         </h1>
-        <p class="hero-description">
-          Con más de 20 años de trayectoria en el rubro, N3i brinda soporte completo en mantenimiento preventivo, reparaciones y proyectos edilicios para comercios, PyMEs y grandes empresas. Dispone de un equipo de profesionales y técnicos matriculados dedicados a resguardar sus instalaciones, redes y tecnología, con la flexibilidad de entregar cada trabajo llave en mano para asegurar la continuidad operativa de cada negocio.
+        <p class="hero-description hero-portada-desc">
+          Un solo responsable para coordinar el mantenimiento, la obra y las instalaciones de tu empresa.
         </p>
-        <div class="hero-actions">
-          <a href="#servicios" class="btn btn-primary">
-            Explorar Portafolio
-            <span class="btn-icon">➔</span>
+        <div class="hero-actions hero-portada-actions">
+          <a
+            href="https://wa.me/5492914168232?text=Hola%20N3i%2C%20quisiera%20pedir%20un%20presupuesto%20para%20mi%20empresa%20en%20Bah%C3%ADa%20Blanca."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary hero-cta-primary"
+          >
+            Pedir presupuesto por WhatsApp
+            <span class="btn-icon" aria-hidden="true">➔</span>
           </a>
-          <a href="#contacto" class="btn btn-secondary">
-            Contacto Inmediato
+          <a href="/obras/" class="btn btn-secondary hero-cta-secondary">
+            Ver obras realizadas
           </a>
         </div>
       </div>
-      
-      <div class="hero-visual reveal" style="transition-delay: 0.2s;">
-        <div class="hero-image-grid">
-          <div class="visual-glow"></div>
-          <div class="image-box box-main">
-            <img src="/assets/img/steel_frame.webp" alt="Construcción e Ingeniería N3i" width="480" height="320" loading="eager">
+
+      <div class="hero-visual hero-portada-visual">
+        <figure class="hero-selu-figure">
+          <div class="hero-selu-frame">
+            <img
+              src="/assets/img/hero-speed-540.webp"
+              srcset="/assets/img/hero-speed-360.webp 360w, /assets/img/hero-speed-540.webp 540w, /assets/img/hero-speed-900.webp 900w"
+              sizes="(max-width: 768px) min(calc(100vw - 32px), 340px), 440px"
+              alt="Centro logístico de Speed Business en Bahía Blanca — Obra llave en mano ejecutada por N3i"
+              width="1080"
+              height="1080"
+              loading="eager"
+              fetchpriority="high"
+              decoding="async"
+            />
           </div>
-          <div class="image-box box-sub">
-            <img src="/assets/img/automation.webp" alt="Automatizaciones y Domótica N3i" width="280" height="180" loading="eager">
-          </div>
-        </div>
-        
-        <div class="floating-badge badge-1 float-animation-1">
-          <div class="badge-icon">🛠️</div>
-          <div class="badge-text">
-            <h4>+20 Años</h4>
-            <p>Trayectoria</p>
-          </div>
-        </div>
-        
-        <div class="floating-badge badge-2 float-animation-2">
-          <div class="badge-icon">✓</div>
-          <div class="badge-text">
-            <h4>100%</h4>
-            <p>Matriculados</p>
-          </div>
-        </div>
+          <figcaption class="hero-selu-caption">
+            <span class="hero-selu-dot" aria-hidden="true"></span>
+            Obra llave en mano · Centro logístico de Speed Business, Bahía Blanca
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -325,6 +322,20 @@ const schemaData = JSON.stringify({
       </div>
     </div>
 
+    <!-- Accesos directos a páginas específicas de servicio -->
+    <div class="service-featured-links reveal" aria-label="Páginas detalladas de servicios">
+      <a href="/mantenimiento-pymes-bahia-blanca/" class="service-featured-card">
+        <span class="service-featured-eyebrow">Servicio destacado</span>
+        <strong class="service-featured-title">Mantenimiento para PyMEs en Bahía Blanca</strong>
+        <span class="service-featured-cta">Ver alcance y caso real <span aria-hidden="true">➔</span></span>
+      </a>
+      <a href="/electricidad-industrial-tableros-bahia-blanca/" class="service-featured-card">
+        <span class="service-featured-eyebrow">Servicio destacado</span>
+        <strong class="service-featured-title">Electricidad industrial y tableros en Bahía Blanca</strong>
+        <span class="service-featured-cta">Ver alcance y caso real <span aria-hidden="true">➔</span></span>
+      </a>
+    </div>
+
     <!-- Filters -->
     <div class="services-filters reveal">
         <button class="filter-btn active" data-filter="all">Todos los Servicios</button>
@@ -348,6 +359,9 @@ const schemaData = JSON.stringify({
           <p class="service-description">
             Diseño, montaje y mantenimiento de tableros eléctricos principales y seccionales, tendido de cableados de baja y media tensión, puestas a tierra certificadas con medición de jabalina, iluminación eficiente LED y corrección del factor de potencia. Soluciones eléctricas seguras y estables diseñadas a la medida de comercios, PyMEs y grandes industrias.
           </p>
+          <a href="/electricidad-industrial-tableros-bahia-blanca/" class="service-card-inline-link">
+            Ver servicio de electricidad y tableros <span aria-hidden="true">➔</span>
+          </a>
         </div>
 
         <!-- 2. Sistemas de Gas Industrial & PyMEs -->
@@ -1321,3 +1335,285 @@ const schemaData = JSON.stringify({
 
   <Footer />
 </Layout>
+
+<style>
+  /* Portada optimizada (móvil primero, cero CLS, foto única Selú) */
+  .hero-portada {
+    min-height: min(92vh, 840px);
+    padding: calc(var(--nav-height) + 24px) 0 56px 0;
+  }
+
+  .hero-portada-grid {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: 44px;
+    align-items: center;
+  }
+
+  .hero-portada-title {
+    font-size: clamp(2.15rem, 4.3vw, 3.6rem);
+    line-height: 1.1;
+    margin-bottom: 18px;
+  }
+
+  .hero-portada-desc {
+    font-size: clamp(1rem, 1.5vw, 1.2rem);
+    line-height: 1.6;
+    margin-bottom: 30px;
+    max-width: 560px;
+  }
+
+  .hero-portada-actions {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .hero-portada-visual {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+  }
+
+  .hero-selu-figure {
+    width: 100%;
+    max-width: 440px;
+    margin: 0;
+    background: rgba(17, 20, 22, 0.82);
+    border: 1px solid rgba(140, 198, 63, 0.24);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: 0 24px 52px rgba(0, 0, 0, 0.55);
+  }
+
+  .hero-selu-frame {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: #111416;
+    overflow: hidden;
+  }
+
+  .hero-selu-frame img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center center;
+  }
+
+  .hero-selu-caption {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 14px;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    line-height: 1.35;
+  }
+
+  .hero-selu-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--accent);
+    flex-shrink: 0;
+  }
+
+  /* Accesos a las páginas específicas de servicio en #servicios */
+  .service-featured-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin: 0 auto 36px auto;
+    max-width: 960px;
+  }
+
+  .service-featured-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px 22px;
+    background: rgba(25, 28, 30, 0.78);
+    border: 1px solid rgba(140, 198, 63, 0.24);
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    transition: var(--transition-smooth);
+  }
+
+  .service-featured-card:hover {
+    border-color: var(--accent);
+    background: rgba(35, 40, 43, 0.92);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.38);
+  }
+
+  .service-featured-eyebrow {
+    font-family: var(--font-title);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  .service-featured-title {
+    font-family: var(--font-title);
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1.3;
+  }
+
+  .service-featured-cta {
+    margin-top: 4px;
+    font-family: var(--font-title);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--accent);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .service-card-inline-link {
+    margin-top: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    font-family: var(--font-title);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--accent);
+    text-decoration: none;
+    position: relative;
+    z-index: 2;
+  }
+
+  .service-card-inline-link:hover {
+    text-decoration: underline;
+  }
+
+  @media (max-width: 992px) {
+    .hero-portada {
+      min-height: auto;
+      padding: 90px 0 48px 0;
+    }
+
+    .hero-portada-grid {
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+
+    .hero-portada-visual {
+      justify-content: center;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .hero-portada {
+      padding: 78px 0 36px 0;
+    }
+
+    .hero-portada .container {
+      padding-top: 0;
+    }
+
+    .hero-portada-content {
+      text-align: left;
+    }
+
+    .hero-portada .hero-tag {
+      font-size: 11px;
+      padding: 5px 11px;
+      margin-bottom: 10px;
+      max-width: 100%;
+    }
+
+    .hero-portada-title {
+      font-size: clamp(1.56rem, 6.2vw, 2.2rem);
+      line-height: 1.13;
+      margin-bottom: 10px;
+    }
+
+    .hero-portada-desc {
+      font-size: 0.94rem;
+      line-height: 1.46;
+      margin-bottom: 16px;
+    }
+
+    .hero-portada-actions {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 10px;
+    }
+
+    .hero-portada-actions .btn {
+      width: 100%;
+      min-height: 46px;
+      padding: 11px 16px;
+      font-size: 0.9rem;
+    }
+
+    .hero-portada-visual {
+      margin-top: 4px;
+      height: auto;
+      overflow: visible;
+    }
+
+    .hero-selu-figure {
+      max-width: 340px;
+      margin: 0 auto;
+    }
+
+    .hero-selu-frame {
+      aspect-ratio: 1 / 1;
+    }
+
+    .service-featured-links {
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .service-featured-card {
+      padding: 16px 18px;
+    }
+  }
+
+  @media (max-width: 360px) {
+    .hero-portada {
+      padding: 72px 0 32px 0;
+    }
+
+    .hero-portada .hero-tag {
+      margin-bottom: 8px;
+      padding: 4px 10px;
+      font-size: 10.5px;
+    }
+
+    .hero-portada-title {
+      font-size: 1.48rem;
+      margin-bottom: 8px;
+    }
+
+    .hero-portada-desc {
+      font-size: 0.9rem;
+      line-height: 1.42;
+      margin-bottom: 14px;
+    }
+
+    .hero-portada-actions {
+      gap: 8px;
+    }
+
+    .hero-portada-actions .btn {
+      padding: 10px 14px;
+      min-height: 46px;
+      font-size: 0.86rem;
+    }
+  }
+</style>
